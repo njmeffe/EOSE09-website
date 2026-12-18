@@ -1,6 +1,6 @@
 ---
 title: "Stata Lab 2: Mapping Growth - Across Space and Time"
-author: Vinzent Ostermeyer, adapted by Nico Meffe
+author: Vinzent Ostermeyer and Jonathan Jayes, adapted by Nico Meffe
 date: 2025-02-27
 format:
   # pdf:

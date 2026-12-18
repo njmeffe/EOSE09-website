@@ -1,6 +1,6 @@
 ********************************************************************************
 * 			Regional Economics 2022: Lab 1							   *
-* 					Author: Vinzent Ostermeyer								   *
+* 					Author: Vinzent Ostermeyer and Jonathan Jayes								   *
 *					Adapted: Nico Meffe									   *
 ********************************************************************************
 

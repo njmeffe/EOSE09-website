@@ -1,6 +1,6 @@
 ---
 title: "Stata Lab 1: Mapping Growth - Basic Maps"
-author: Vinzent Ostermeyer, adapted by Nico Meffe
+author: Vinzent Ostermeyer and Jonathan Jayes, adapted by Nico Meffe
 date: 2026-02-09
 format:
   html:

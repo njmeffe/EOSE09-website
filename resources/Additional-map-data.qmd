@@ -1,7 +1,7 @@
 ---
 title: "Additional Data: Eurostat"
 image: "resource_logo_2.png"
-author: "Nico Meffe"
+author: "Jonathan Jayes, adapted by Nico Meffe"
 date: today
 execute: 
   eval: true

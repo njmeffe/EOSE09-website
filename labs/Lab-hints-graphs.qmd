@@ -1,6 +1,6 @@
 ---
 title: "Stata Lab Hints: Basic Graphs"
-author: Nico Meffe
+author: Jonathan Jayes, adapted by Nico Meffe
 date: today
 format:
   html:
