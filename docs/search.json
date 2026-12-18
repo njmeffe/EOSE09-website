@@ -25,7 +25,7 @@
     "href": "index.html#lectures",
     "title": "EOSE09 - Economy and Society: Regional Development and Growth",
     "section": "Lectures",
-    "text": "Lectures\n\n\n\n\n\n\n\n\n\n\nData visualization\n\n\n\n\n\n\n\n\n\nFeb 19, 2026\n\n\n\n\n\n\nNo matching items"
+    "text": "Lectures\n\n\n\n\n\n\n\n\n\n\nData visualization\n\nOriginal presentation by Jonathan Jayes, modified and updated by Nico Meffe\n\n\n\n\n\n\n\n\n\nFeb 5, 2026\n\n\n\n\n\n\nNo matching items"
   },
   {
     "objectID": "index.html#resources",
@@ -1061,7 +1061,7 @@
     "href": "lectures/lecture-1.html",
     "title": "EOSE09",
     "section": "",
-    "text": "title: “Data visualization” title-slide-attributes: data-background-image: “lecture-1-resources/preview.png” data-background-size: “30%” data-background-opacity: “0.6” format: revealjs: code-overflow: wrap width: 1600 height: 900 fig-align: center default-image-extension: svg fig-width: 8 fig-height: 6 chalkboard: true show-notes: False\nbeamer: theme: Madrid aspectratio: 169 classoption: handout\nimage: “lecture-1-resources/preview.png” editor: markdown: wrap: sentence date: today"
+    "text": "Data visualization\nOriginal presentation by Jonathan Jayes, modified and updated by Nico Meffe\n2026-02-05"
   },
   {
     "objectID": "lectures/lecture-1.html#the-importance-of-a-good-story",

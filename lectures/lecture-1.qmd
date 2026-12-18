@@ -1,6 +1,7 @@
 ---
 title: "Data visualization"
-subtitle: "Presented by Nico Meffe"
+subtitle: "Original presentation by Jonathan Jayes, modified and updated by Nico Meffe"
+description: "Original presentation by Jonathan Jayes, modified and updated by Nico Meffe"
 title-slide-attributes:
   data-background-image: "lecture-1-resources/preview.png"
   data-background-size: "30%"
@@ -22,7 +23,7 @@ image: "lecture-1-resources/preview.png"
 editor: 
   markdown: 
     wrap: sentence
-date: 19 February 2026
+date: 2026-02-05
 ---
 
 ```{r}
